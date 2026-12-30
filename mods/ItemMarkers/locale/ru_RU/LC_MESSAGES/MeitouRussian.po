@@ -1,0 +1,169 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "TooltipRuntime.ItemTip not found: no marks"
+msgstr "TooltipRuntime.ItemTip не найден: нет меток"
+
+msgid "invalid Profile"
+msgstr "Недействительный профиль"
+
+msgid "invalid Grade"
+msgstr "Недействительный класс"
+
+msgid "unknown section/key"
+msgstr "Неизвестный раздел/ключ"
+
+msgid "unsafe/unbounded Rule"
+msgstr "Небезопасное/неограниченное правило"
+
+msgid "line exceeds 511 bytes"
+msgstr "Линия превышает 511 байт"
+
+msgid "expected section/key=value"
+msgstr "ожидаемый раздел/ключ = значение"
+
+msgid "duplicate/empty key"
+msgstr "Дублированный/пустый ключ"
+
+msgid "Show key"
+msgstr "Клавиша показа"
+
+msgid "Top left"
+msgstr "Верхний слева"
+
+msgid "Top right"
+msgstr "Верхний правый"
+
+msgid "Bottom left"
+msgstr "Внизу слева"
+
+msgid "Bottom right"
+msgstr "Внизу справа"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "All marks on item icons."
+msgstr "Все отметки на иконках."
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Grade colour"
+msgstr "Классный цвет"
+
+msgid "Armour, weapons, crossbows and limbs get the colour of their grade, as in the item tooltip."
+msgstr "Броня, оружие, арбалеты и конечности получают цвет своей марки, как в элементе инструментарий."
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Fill - the whole cell, frame - the edge with a glow inside, gradient - from the bottom, star - in the corner."
+msgstr "Заполните — всю ячейку, рама — край со свечением внутри, градиент — снизу, звезда — в углу."
+
+msgid "Star corner"
+msgstr "Звездный угол"
+
+msgid "Where the star of the Star style goes."
+msgstr "Куда уходит звезда звездного стиля."
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "How bright the grade colour is, 1-10 (10% steps)."
+msgstr "Насколько яркая градусная окраска, 1-10 (10% шагов)."
+
+msgid "From grade"
+msgstr "Сортировать"
+
+msgid "Colour items of this grade and better. 0 and 1 are grey and beige - ordinary items; 2 - from blue."
+msgstr "Цветные предметы этого сорта и лучше. 0 и 1 - серые и бежевые - обычные предметы; 2 - синие."
+
+msgid "Stolen"
+msgstr "украденный"
+
+msgid "The game's steal pointer on stolen items."
+msgstr "Украденный указатель игры на украденные предметы."
+
+msgid "Badges"
+msgstr "значки"
+
+msgid "Stolen badge size"
+msgstr "Размер украденного значка"
+
+msgid "In pixels."
+msgstr "В пикселях."
+
+msgid "Stolen badge strength"
+msgstr "Украденный значок Сила"
+
+msgid "How visible the badge is, 1-10 (10% steps)."
+msgstr "Насколько виден значок, 1-10 (10% шагов)."
+
+msgid "Bought and sold in this trade"
+msgstr "Куплено и продано в этой отрасли"
+
+msgid "A bag in the top right corner of items that changed hands in the open trade window: gold - "
+msgstr "Сумка в верхнем правом углу предметов, сменивших руки в открытом торговом окне: золото - "
+
+msgid "you sold it, green - you bought it. Gone in the next trade window."
+msgstr "Ты продал его, зеленый - ты купил его. Ушли в следующее торговое окно."
+
+msgid "Sold bag"
+msgstr "Проданная сумка"
+
+msgid "Colour of the bag on items you sold, #RRGGBB."
+msgstr "Цвет сумки на предметах, которые вы продали, #RRGGBB."
+
+msgid "Bought bag"
+msgstr "Купить сумку"
+
+msgid "Colour of the bag on items you bought, #RRGGBB."
+msgstr "Цвет сумки на предметах, которые вы купили, #RRGGBB"
+
+msgid "Faction uniform"
+msgstr "Фракционная униформа"
+
+msgid "The game's hand pointer on armour that is a faction uniform: wearing it you look like one of them."
+msgstr "Ручной указатель игры на доспехах, который является униформой фракции: на нем вы выглядите как один из них."
+
+msgid "Uniform badge size"
+msgstr "Единый размер значка"
+
+msgid "Uniform badge strength"
+msgstr "Унифицированная прочность значка"
+
+msgid "Eye on learned blueprints"
+msgstr "Взгляд на выученные чертежи"
+
+msgid "An eye in the lower left corner of a blueprint icon if that blueprint is already learned - no "
+msgstr "Глаз в нижнем левом углу иконки чертежа, если этот чертеж уже изучен - нет "
+
+msgid "need to buy it again."
+msgstr "Его нужно купить еще раз."
+
+msgid "Eye on known location maps"
+msgstr "Взгляд на известные карты местоположений"
+
+msgid "An eye in the lower left corner of a map icon when all listed locations are already "
+msgstr "Глаз в левом нижнем углу значка карты, когда все перечисленные места уже "
+
+msgid "discovered. Maps without locations are not marked."
+msgstr "Обнаружен. Карты без локаций не помечены."
+
+msgid "Reload custom grade rules"
+msgstr "Перезагрузка пользовательских правил оценки"
+
+msgid "Reload profiles from the grades folder. Invalid files leave the previous rules active."
+msgstr "Перезагрузите профили из папки оценок. Недействительные файлы оставляют предыдущие правила активными."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "In RE_Kenshi_log.txt: the first 200 marked items (kind, level, grade) and how long marking takes."
+msgstr "в RE_Kenshi_log.txtПервые 200 отмеченных предметов (вид, уровень, класс) и сколько времени занимает маркировка."
+
+msgid "Diagnostics"
+msgstr "Диагностика"
